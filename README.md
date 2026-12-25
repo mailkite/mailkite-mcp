@@ -9,6 +9,8 @@
 
 <h1 align="center">@mailkite/mcp</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mailkite-mailkite-mcp-19d44f39/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mailkite-mailkite-mcp-19d44f39)
+
 <p align="center">
   <b>Email for every product you ship</b> — receive email as a webhook, send over a verified domain, give an AI agent its own inbox.
   <br>The official <a href="https://mailkite.dev">MailKite</a> library for AI agents (MCP).
